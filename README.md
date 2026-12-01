@@ -9,6 +9,7 @@ This is the Johnson Haoran Ji's study note, only for referencing and studying, n
 | [MATH 1ZA3](./1ZA3) | Engineering Mathematics I |
 | [MATH 1ZB3](./1ZB3) | Engineering Mathematics II – A |
 | [MATH 1ZC3](./1ZC3) | Engineering Mathematics II – B |
+| [ENGINEER 1P13](./1P13) | Integrated Cornerstone Design Projects in Engineering |
 
 ## Level II
 
