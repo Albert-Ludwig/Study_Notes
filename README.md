@@ -17,7 +17,7 @@ This is the Johnson Haoran Ji's study note, only for referencing and studying, n
 | MATH 2Z03 | Engineering Mathematics III |
 | MATH 2ZZ3 | Engineering Mathematics IV |
 | MECHTRON 2MD3 | Data Structures and Algorithms for Mechatronics |
-| MECHTRON 2MP3 | Programming for Mechatronics |
+| [MECHTRON 2MP3](./2MP3) | Programming for Mechatronics |
 | MECHTRON 2TA4 | Embedded Systems Design I |
 | ENGPHYS 2A04 | Electricity and Magnetism |
 | ENGPHYS 2CD4 | Computational Mechanics: Dynamics |
